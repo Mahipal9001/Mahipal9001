@@ -34,8 +34,8 @@ Currently working as a **Principal MySQL DBA at Abjayon Consultancy Pvt. Ltd.**,
 ---
 
 ## 📫 Connect With Me
-- **LinkedIn**: [Mahipal Reddy Pulakanti](https://www.linkedin.com/in/mahipal-reddy-pulakanti/)  
-- **Email**: mahipalreddy@example.com  
+- **LinkedIn**: [Mahipal Reddy Pulakanti](linkedin.com/in/mahipal-reddy-pulakanti-60855779)  
+- **Email**: mahipal9001@gmail.com  
 - **GitHub**: [Mahipal9001](https://github.com/Mahipal9001)  
 
 💡 *Open to collaboration on database engineering, performance optimization, and cloud data projects.*  
