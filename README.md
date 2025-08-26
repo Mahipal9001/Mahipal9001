@@ -2,7 +2,7 @@
 
 ### 🚀 Principal MySQL DBA | Database Engineer | Cloud & Data Enthusiast  
 
-I am a **seasoned MySQL Database Administrator** with 7+ years of experience in **database performance tuning, migrations, automation, and cloud data platforms**.  
+I am a **seasoned MySQL Database Administrator** with 10+ years of experience in **database performance tuning, migrations, automation, and cloud data platforms**.  
 Currently working as a **Principal MySQL DBA at Abjayon Consultancy Pvt. Ltd.**, I specialize in designing scalable data solutions for enterprise and high-traffic environments.  
 
 ---
